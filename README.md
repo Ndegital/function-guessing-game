@@ -1,4 +1,4 @@
-# ⚔️ Function Guessing Game
+# Function Guessing Game
 
 **グラフを見て、正しい関数を当てよう！**
 
